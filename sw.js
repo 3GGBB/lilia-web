@@ -1,5 +1,5 @@
 /* LILIA 出图工具 - 离线缓存 */
-const CACHE = 'lilia-v560-1';
+const CACHE = 'lilia-v562-1';
 const ASSETS = [
   './',
   './index.html',
