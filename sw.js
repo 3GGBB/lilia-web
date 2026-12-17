@@ -1,5 +1,5 @@
 /* LILIA 出图工具 - 离线缓存 */
-const CACHE = 'lilia-v562-2';
+const CACHE = 'lilia-v562-3';
 const ASSETS = [
   './',
   './index.html',
@@ -33,7 +33,7 @@ self.addEventListener('fetch', (e) => {
   // 页面导航：优先网络，失败回退缓存（保证改版能及时生效，断网也能开）
   if (req.mode === 'navigate') {
     e.respondWith(
-      fetch(req)
+      fetch(req, { cache: 'no-cache' })
         .then((res) => {
           const copy = res.clone();
           caches.open(CACHE).then((c) => c.put('./index.html', copy));
