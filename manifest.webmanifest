@@ -2,7 +2,7 @@
   "name": "LILIA 淋浴房 · 出图与报价",
   "short_name": "LILIA出图",
   "description": "LILIA 淋浴房非标出图与报价工具",
-  "start_url": "./?v=563",
+  "start_url": "./?v=564",
   "scope": "./",
   "display": "standalone",
   "orientation": "any",
